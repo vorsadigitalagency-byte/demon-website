@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marlowe & Ash — Considered Clothing, London</title>
+<meta name="description" content="Considered clothing in natural fabrics, made in small runs. Free UK delivery over £75, easy 30-day returns.">
+<meta property="og:title" content="Marlowe & Ash — Considered Clothing, London">
+<meta property="og:description" content="Quiet clothes for loud weeks. Small-run, natural fabrics, made to last.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F3EEE7; --panel:#FFFFFF; --ink:#1A1815;
+    --clay:#B8724F; --clay-soft:#D19271; --muted:#7A7369; --border:#E2DACC;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ background:var(--bg); color:var(--ink); font-family:'Jost', sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3{ font-family:'Cormorant', serif; font-weight:600; }
+  a{ color:inherit; text-decoration:none; }
+  .wrap{ max-width:1100px; margin:0 auto; padding:0 28px; }
+  a:focus-visible, button:focus-visible{ outline:3px solid var(--clay); outline-offset:2px; }
+
+  .marquee{ background:var(--ink); color:var(--bg); overflow:hidden; white-space:nowrap; padding:9px 0; }
+  .marquee-track{ display:inline-block; animation:scroll 24s linear infinite; font-size:12.5px; letter-spacing:0.12em; text-transform:uppercase; }
+  .marquee-track span{ margin:0 28px; }
+  @keyframes scroll{ 0%{ transform:translateX(0); } 100%{ transform:translateX(-50%); } }
+
+  header{ padding:28px 0; border-bottom:1px solid var(--border); }
+  nav{ display:flex; justify-content:space-between; align-items:center; }
+  .brand{ font-family:'Cormorant', serif; font-weight:600; font-size:26px; letter-spacing:0.04em; }
+  .nav-links{ display:flex; gap:38px; list-style:none; }
+  .nav-links a{ font-size:12.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+  .nav-links a:hover{ color:var(--clay); }
+  .nav-cta{ font-size:12.5px; letter-spacing:0.1em; text-transform:uppercase; border-bottom:1px solid var(--ink); padding-bottom:3px; }
+
+  .hero{ padding:60px 0 0; }
+  .hero-grid{ display:grid; grid-template-columns:1fr 1fr; gap:0; align-items:center; }
+  .hero-text{ padding-right:56px; }
+  .eyebrow{ font-size:12.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--clay); margin-bottom:20px; }
+  .hero h1{ font-size:56px; line-height:1.08; margin-bottom:22px; font-style:italic; }
+  .hero p{ color:var(--muted); font-size:15.5px; max-width:400px; margin-bottom:32px; }
+  .btn{ display:inline-flex; align-items:center; gap:10px; padding:15px 30px; font-size:12.5px; letter-spacing:0.1em; text-transform:uppercase; font-weight:500; cursor:pointer; transition:all .2s ease; border:none; }
+  .btn-clay{ background:var(--clay); color:#fff; border:1px solid var(--clay); }
+  .btn-clay:hover{ background:var(--clay-soft); }
+  .btn-outline{ border:1px solid var(--ink); color:var(--ink); background:transparent; }
+  .btn-outline:hover{ background:var(--ink); color:var(--bg); }
+  .hero-visual{ height:520px; display:flex; align-items:center; justify-content:center; border-left:1px solid var(--border); position:relative; overflow:hidden;
+    background: linear-gradient(160deg, #EFE7DB 0%, #E4D6C4 55%, #D8C4AC 100%); }
+  .hero-visual svg{ width:64%; max-width:280px; }
+  .hero-caption{ position:absolute; bottom:22px; left:50%; transform:translateX(-50%); font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--clay); }
+
+  section{ padding:90px 0; }
+  .section-head{ text-align:center; max-width:520px; margin:0 auto 52px; }
+  .kicker{ font-size:12.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--clay); margin-bottom:14px; }
+  .section-head h2{ font-size:34px; margin-bottom:10px; }
+  .section-head p{ color:var(--muted); font-size:14.5px; }
+
+  .collection-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .piece-card{ background:var(--panel); border:1px solid var(--border); }
+  .piece-visual{ height:280px; display:flex; align-items:center; justify-content:center; border-bottom:1px solid var(--border); position:relative; overflow:hidden;
+    background:linear-gradient(150deg, #F5F0E8, #E7D9C8); }
+  .piece-visual svg{ width:52%; max-width:150px; }
+  .piece-body{ padding:20px; }
+  .piece-body h3{ font-size:19px; margin-bottom:6px; font-weight:500; }
+  .piece-price{ font-size:14px; color:var(--clay); margin-bottom:6px; }
+  .piece-note{ font-size:12px; color:var(--muted); }
+
+  /* SIZE + RETURNS */
+  .service-strip{ background:var(--panel); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+  .service-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:32px; text-align:center; }
+  .service-item h3{ font-size:19px; margin-bottom:10px; font-weight:500; }
+  .service-item p{ font-size:13.5px; color:var(--muted); }
+
+  .philosophy{ background:var(--ink); color:var(--bg); text-align:center; }
+  .philosophy h2{ font-size:34px; max-width:640px; margin:0 auto 20px; font-style:italic; line-height:1.3; }
+  .philosophy p{ color:rgba(243,238,231,.65); max-width:480px; margin:0 auto; font-size:14.5px; }
+
+  /* REVIEWS */
+  .reviews-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .review-card{ padding:6px; }
+  .stars{ color:var(--clay); letter-spacing:2px; margin-bottom:12px; font-size:14px; }
+  .review-card p{ font-size:14px; color:var(--ink); font-style:italic; margin-bottom:12px; }
+  .review-name{ font-size:12.5px; color:var(--muted); letter-spacing:0.04em; text-transform:uppercase; }
+
+  .newsletter{ text-align:center; }
+  .newsletter-form{ display:flex; max-width:420px; margin:0 auto; border:1px solid var(--ink); }
+  .newsletter-form input{ flex:1; border:none; background:transparent; padding:14px 16px; font-family:'Jost'; font-size:13.5px; color:var(--ink); }
+  .newsletter-form input:focus{ outline:none; }
+  .newsletter-form button{ background:var(--ink); color:var(--bg); border:none; padding:14px 24px; font-size:12.5px; letter-spacing:0.1em; text-transform:uppercase; cursor:pointer; }
+
+  footer{ border-top:1px solid var(--border); padding:32px 0; text-align:center; color:var(--muted); font-size:12.5px; letter-spacing:0.04em; }
+  .social-row{ display:flex; justify-content:center; gap:24px; margin-bottom:16px; }
+  .social-row a{ text-transform:uppercase; letter-spacing:0.08em; font-size:12px; color:var(--muted); }
+  .social-row a:hover{ color:var(--clay); }
+
+  @media (max-width:860px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .hero-text{ padding:0 0 40px; }
+    .hero-visual{ border-left:none; border-top:1px solid var(--border); height:340px; }
+    .hero h1{ font-size:38px; }
+    .collection-grid{ grid-template-columns:1fr 1fr; gap:16px; }
+    .service-grid, .reviews-grid{ grid-template-columns:1fr; gap:28px; }
+    .nav-links{ display:none; }
+    section{ padding:56px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>FREE UK DELIVERY OVER £75</span>
+    <span>30-DAY EASY RETURNS</span>
+    <span>MADE TO LAST, NOT TO LANDFILL</span>
+    <span>FREE UK DELIVERY OVER £75</span>
+    <span>30-DAY EASY RETURNS</span>
+    <span>MADE TO LAST, NOT TO LANDFILL</span>
+  </div>
+</div>
+
+<header>
+  <nav class="wrap">
+    <div class="brand">Marlowe & Ash</div>
+    <ul class="nav-links">
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#philosophy">Our Approach</a></li>
+    </ul>
+    <a href="#" class="nav-cta">Shopping Bag (0)</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="eyebrow">Autumn Collection</div>
+      <h1>Quiet Clothes for Loud Weeks</h1>
+      <p>Considered pieces in natural fabrics, designed to be worn for years rather than a season.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a href="#collection" class="btn btn-clay">Shop the Edit</a>
+        <a href="#philosophy" class="btn btn-outline">Our Approach</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line illustration of a wool overcoat on a hanger">
+        <path d="M100 18 L100 32" stroke="#3A2E22" stroke-width="1.5"/>
+        <path d="M85 18 Q100 4 115 18" stroke="#3A2E22" stroke-width="1.5" fill="none"/>
+        <path d="M100 32 L60 58 L38 130 L48 132 L58 92" stroke="#3A2E22" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+        <path d="M100 32 L140 58 L162 130 L152 132 L142 92" stroke="#3A2E22" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+        <path d="M60 58 Q100 78 140 58" stroke="#3A2E22" stroke-width="1.5" fill="none"/>
+        <path d="M58 92 L52 240 Q100 252 148 240 L142 92" stroke="#3A2E22" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+        <path d="M100 78 L100 235" stroke="#3A2E22" stroke-width="1" stroke-dasharray="2 4"/>
+        <circle cx="100" cy="112" r="1.6" fill="#3A2E22"/>
+        <circle cx="100" cy="148" r="1.6" fill="#3A2E22"/>
+        <circle cx="100" cy="184" r="1.6" fill="#3A2E22"/>
+        <path d="M60 58 Q54 100 58 140" stroke="#3A2E22" stroke-width="1" fill="none" opacity="0.5"/>
+        <path d="M140 58 Q146 100 142 140" stroke="#3A2E22" stroke-width="1" fill="none" opacity="0.5"/>
+      </svg>
+      <span class="hero-caption">The Wool Overcoat</span>
+    </div>
+  </div>
+</section>
+
+<section id="collection">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">The Edit</div>
+      <h2>This Season's Pieces</h2>
+      <p>A small, considered collection — nothing you'll want to give away by spring.</p>
+    </div>
+    <div class="collection-grid">
+      <div class="piece-card">
+        <div class="piece-visual">
+          <svg viewBox="0 0 160 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line illustration of a wool overcoat">
+            <path d="M80 14 L80 26" stroke="#4A3B2C" stroke-width="1.4"/>
+            <path d="M68 14 Q80 4 92 14" stroke="#4A3B2C" stroke-width="1.4" fill="none"/>
+            <path d="M80 26 L48 46 L30 100 L38 102 L46 70" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M80 26 L112 46 L130 100 L122 102 L114 70" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M48 46 Q80 62 112 46" stroke="#4A3B2C" stroke-width="1.4" fill="none"/>
+            <path d="M46 70 L42 184 Q80 194 118 184 L114 70" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M80 62 L80 180" stroke="#4A3B2C" stroke-width="0.9" stroke-dasharray="2 4"/>
+            <circle cx="80" cy="88" r="1.4" fill="#4A3B2C"/>
+            <circle cx="80" cy="116" r="1.4" fill="#4A3B2C"/>
+            <circle cx="80" cy="144" r="1.4" fill="#4A3B2C"/>
+          </svg>
+        </div>
+        <div class="piece-body"><h3>The Wool Overcoat</h3><div class="piece-price">£245</div><div class="piece-note">Sizes UK 8–18 · Full size guide available</div></div>
+      </div>
+      <div class="piece-card">
+        <div class="piece-visual">
+          <svg viewBox="0 0 160 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line illustration of a linen shirt">
+            <path d="M80 16 L80 28" stroke="#4A3B2C" stroke-width="1.4"/>
+            <path d="M70 16 Q80 8 90 16" stroke="#4A3B2C" stroke-width="1.4" fill="none"/>
+            <path d="M80 28 L54 42 L38 78 L48 82 L58 58" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M80 28 L106 42 L122 78 L112 82 L102 58" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M54 42 Q80 56 106 42" stroke="#4A3B2C" stroke-width="1.4" fill="none"/>
+            <path d="M58 58 L54 170 Q80 178 106 170 L102 58" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M80 44 L80 168" stroke="#4A3B2C" stroke-width="0.9"/>
+            <circle cx="80" cy="60" r="1.3" fill="#4A3B2C"/>
+            <circle cx="80" cy="82" r="1.3" fill="#4A3B2C"/>
+            <circle cx="80" cy="104" r="1.3" fill="#4A3B2C"/>
+            <circle cx="80" cy="126" r="1.3" fill="#4A3B2C"/>
+            <path d="M68 44 L64 96 L58 100" stroke="#4A3B2C" stroke-width="0.8" fill="none" opacity="0.55"/>
+            <path d="M92 44 L96 96 L102 100" stroke="#4A3B2C" stroke-width="0.8" fill="none" opacity="0.55"/>
+          </svg>
+        </div>
+        <div class="piece-body"><h3>Relaxed Linen Shirt</h3><div class="piece-price">£78</div><div class="piece-note">Sizes UK 6–20 · Full size guide available</div></div>
+      </div>
+      <div class="piece-card">
+        <div class="piece-visual">
+          <svg viewBox="0 0 160 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line illustration of a merino wool jumper">
+            <path d="M80 18 Q80 28 80 30" stroke="#4A3B2C" stroke-width="1.4"/>
+            <ellipse cx="80" cy="20" rx="13" ry="7" stroke="#4A3B2C" stroke-width="1.4" fill="none"/>
+            <path d="M80 30 L50 44 L34 84 L46 90 L56 62" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M80 30 L110 44 L126 84 L114 90 L104 62" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M50 44 Q80 60 110 44" stroke="#4A3B2C" stroke-width="1.4" fill="none"/>
+            <path d="M56 62 L50 176 Q80 186 110 176 L104 62" stroke="#4A3B2C" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M50 176 L110 176" stroke="#4A3B2C" stroke-width="2" opacity="0.6"/>
+            <path d="M56 100 Q80 108 104 100" stroke="#4A3B2C" stroke-width="0.8" fill="none" opacity="0.5"/>
+            <path d="M54 120 Q80 128 106 120" stroke="#4A3B2C" stroke-width="0.8" fill="none" opacity="0.5"/>
+            <path d="M52 140 Q80 148 108 140" stroke="#4A3B2C" stroke-width="0.8" fill="none" opacity="0.5"/>
+            <path d="M52 160 Q80 168 108 160" stroke="#4A3B2C" stroke-width="0.8" fill="none" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="piece-body"><h3>The Merino Jumper</h3><div class="piece-price">£112</div><div class="piece-note">Sizes UK 8–18 · Full size guide available</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="service-strip">
+  <div class="wrap service-grid">
+    <div class="service-item"><h3>Size Guide</h3><p>Full UK measurements for every piece, with fit notes from our team — so you order right the first time.</p></div>
+    <div class="service-item"><h3>30-Day Returns</h3><p>Not quite right? Free returns within 30 days, no questions asked, refunded to your original payment method.</p></div>
+    <div class="service-item"><h3>Fabric & Care</h3><p>Full fabric composition and washing instructions listed on every product page.</p></div>
+  </div>
+</section>
+
+<section class="philosophy" id="philosophy">
+  <div class="wrap">
+    <div class="kicker" style="color:var(--clay-soft);">Our Approach</div>
+    <h2>We'd rather make one coat you keep for a decade than ten you keep for a season.</h2>
+    <p>Every piece is made in small runs, from natural fabrics, by people we've worked with for years — not chased down for the cheapest quote.</p>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">From Our Customers</div>
+      <h2>Worn and Loved</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="stars">★★★★★</div><p>"The wool coat is worth every penny — three winters in and it still looks new."</p><div class="review-name">Charlotte B., Verified Buyer</div></div>
+      <div class="review-card"><div class="stars">★★★★★</div><p>"Sizing was spot on thanks to their guide. Returns were genuinely painless when I needed to swap."</p><div class="review-name">Naomi F., Verified Buyer</div></div>
+      <div class="review-card"><div class="stars">★★★★★</div><p>"Rare to find clothes that feel this considered. The linen shirt gets more compliments than anything I own."</p><div class="review-name">Ellie W., Verified Buyer</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:32px;">
+      <div class="kicker">Stay in Touch</div>
+      <h2>Join the Mailing List</h2>
+      <p>New arrivals and considered notes, roughly once a fortnight.</p>
+    </div>
+    <form class="newsletter-form" onsubmit="return false;">
+      <input type="email" placeholder="Your email address" aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="social-row">
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+      <a href="#">TikTok</a>
+    </div>
+    MARLOWE & ASH — CONCEPT DESIGN BY VERSARANGE — LONDON
+  </div>
+</footer>
+
+</body>
+</html>
